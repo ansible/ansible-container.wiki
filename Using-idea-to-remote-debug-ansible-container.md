@@ -25,7 +25,8 @@ Working directory: path to project with issue, like  /mnt/hdd/home/slavko/softas
 
 where _ansible-container.py is script like
 
-```
+```python
+
 # -*- coding: utf-8 -*-
 import re
 import sys
